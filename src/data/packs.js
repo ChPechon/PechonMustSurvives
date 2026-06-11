@@ -1,0 +1,38 @@
+export const PACKS_DATABASE = [
+  {
+    id: 'core',
+    emoji: '📌',
+    title: 'ชีวิต Pechon สู้กลับ',
+    description: 'วิกฤตชีวิตมนุษย์ออฟฟิศสุดฮาและเหตุการณ์สู้กลับในชีวิตประจำวันทั่วไปของ Pechon',
+    gradient: 'from-purple-600 via-indigo-700 to-violet-800',
+    themeColor: 'purple',
+    accentColor: 'text-purple-400',
+    borderColor: 'border-purple-500/50',
+    glowClass: 'glow-purple',
+    bgClass: 'bg-purple-950/30',
+  },
+  {
+    id: 'drinking',
+    emoji: '🍻',
+    title: 'Pechon วงเหล้าพาไป',
+    description: 'วิกฤตปาร์ตี้กลางคืน ความมึนเมา ความลับรั่วไหล และเหตุการณ์ชวนเลิ่กลั่กในวงเหล้า',
+    gradient: 'from-amber-500 via-orange-600 to-amber-700',
+    themeColor: 'amber',
+    accentColor: 'text-amber-400',
+    borderColor: 'border-amber-500/50',
+    glowClass: 'glow-amber',
+    bgClass: 'bg-amber-950/30',
+  },
+  {
+    id: 'survival',
+    emoji: '🧟',
+    title: 'Pechon วันสิ้นโลกสุดขั้ว',
+    description: 'ซอมบี้บุกเมือง ยานอวกาศพัง ภัยพิบัติธรรมชาติระดับโลกที่ Pechon ต้องมีชีวิตรอดให้ได้!',
+    gradient: 'from-red-600 via-rose-700 to-zinc-900',
+    themeColor: 'red',
+    accentColor: 'text-red-400',
+    borderColor: 'border-red-500/50',
+    glowClass: 'glow-red',
+    bgClass: 'bg-red-950/30',
+  }
+];
